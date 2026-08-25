@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+name: azure-fabric-connector
+metadata:
+  template: azure-fabric-connector@0.1.0
+services:
+  api:
+    project: .
+    language: python
+    host: function
+infra:
+  provider: bicep
+  path: infra

@@ -1,0 +1,13 @@
+msal>=1.28.0,<2
+azure-functions>=1.21.3,<2
+aiohttp>=3.9.0,<4
+botbuilder-core>=4.16.0,<5
+botframework-connector>=4.16.0,<5
+azure-identity>=1.19.0,<2
+azure-kusto-data>=4.6.0,<5
+azure-keyvault-secrets>=4.9.0,<5
+httpx>=0.27.0,<1
+mcp>=1.9.0,<2
+pydantic>=2.9.0,<3
+pydantic-settings>=2.5.0,<3
+tenacity>=9.0.0,<10

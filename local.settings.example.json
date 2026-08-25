@@ -1,0 +1,35 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "FABRIC_WORKSPACE_ID": "",
+    "FABRIC_DATA_AGENT_ID": "",
+    "FABRIC_API_BASE_URL": "https://api.fabric.microsoft.com",
+    "FABRIC_TOKEN_SCOPE": "https://api.fabric.microsoft.com/.default",
+    "FABRIC_DELEGATED_SCOPE": "https://analysis.windows.net/powerbi/api/.default",
+    "AZURE_TENANT_ID": "",
+    "AZURE_CLIENT_ID": "",
+    "AZURE_CLIENT_SECRET": "",
+    "KEY_VAULT_URI": "",
+    "KEY_VAULT_SP_SECRET_NAME": "fabric-sp-client-secret",
+    "APPINSIGHTS_INSTRUMENTATIONKEY": "",
+    "APPLICATIONINSIGHTS_CONNECTION_STRING": "",
+    "CHAT_MAX_QUESTION_LENGTH": "2000",
+    "BOT_OAUTH_CONNECTION_NAME": "FabricUserAuth",
+    "TEAMS_USER_TOKEN_OBO": "true",
+    "CHAT_REQUEST_TIMEOUT_SECONDS": "180",
+    "CHAT_MAX_RETRIES": "3",
+    "RATE_LIMIT_REQUESTS_PER_MINUTE": "60",
+    "CORS_ALLOWED_ORIGINS": "*",
+    "REQUIRE_FUNCTION_KEY": "true",
+    "LOG_LEVEL": "INFO",
+    "MICROSOFT_APP_ID": "",
+    "MICROSOFT_APP_PASSWORD": ""
+  },
+  "Host": {
+    "CORS": "*",
+    "CORSCredentials": false
+  }
+}
